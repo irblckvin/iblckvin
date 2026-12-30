@@ -5,7 +5,6 @@
 
 # Extracted page media: keep as normal Git files, not LFS
 media/** -filter -diff -merge -text
-"cinematic mode/**" -filter -diff -merge -text
 wallaper/** -filter -diff -merge -text
 works/** -filter -diff -merge -text
 spotify/** -filter -diff -merge -text
